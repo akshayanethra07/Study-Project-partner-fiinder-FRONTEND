@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Akshaya Nethra",
+    "qualification": "BE CSE",
+    "skills": ["React", "Python", "JavaScript"],
+    "domain": "Web Development",
+    "availability": "Evening",
+    "bio": "Frontend developer interested in React projects."
+  },
+  {
+    "id": 2,
+    "name": "Kishore Kumar",
+    "qualification": "MCA",
+    "skills": ["Machine Learning", "Python"],
+    "domain": "AI / ML",
+    "availability": "Morning",
+    "bio": "ML enthusiast working on AI model building."
+  },
+  {
+    "id": 3,
+    "name": "Harini",
+    "qualification": "BCA",
+    "skills": ["UI/UX", "HTML", "CSS"],
+    "domain": "Frontend Design",
+    "availability": "Evening",
+    "bio": "Passionate about creating beautiful UI screens."
+  },
+  {
+    "id": 4,
+    "name": "Nithish",
+    "qualification": "BTech IT",
+    "skills": ["Java", "SQL"],
+    "domain": "Backend Development",
+    "availability": "Weekend",
+    "bio": "Loves backend API development using Java + SQL."
+  },
+  {
+    "id": 5,
+    "name": "Priya Dharshini",
+    "qualification": "BE ECE",
+    "skills": ["Embedded C", "IoT"],
+    "domain": "IoT Projects",
+    "availability": "Morning",
+    "bio": "Interested in microcontroller-based projects."
+  },
+  {
+    "id": 6,
+    "name": "Manoj",
+    "qualification": "BSc Computer Science",
+    "skills": ["C", "DSA", "Python"],
+    "domain": "Problem Solving",
+    "availability": "Evening",
+    "bio": "Practicing DSA for placements."
+  },
+  {
+    "id": 7,
+    "name": "Lavanya",
+    "qualification": "MSc Computer Science",
+    "skills": ["Data Analytics", "Excel", "Python"],
+    "domain": "Data Science",
+    "availability": "Evening",
+    "bio": "Working on data visualization and analytics."
+  },
+  {
+    "id": 8,
+    "name": "Arun Kumar",
+    "qualification": "BE Mechanical",
+    "skills": ["AutoCAD", "Design Thinking"],
+    "domain": "Product Design",
+    "availability": "Weekend",
+    "bio": "Interested in CAD design and modelling."
+  },
+  {
+    "id": 9,
+    "name": "Sahana",
+    "qualification": "BTech AI & DS",
+    "skills": ["Deep Learning", "Python"],
+    "domain": "AI / Deep Learning",
+    "availability": "Morning",
+    "bio": "Focused on neural networks and deep learning research."
+  },
+  {
+    "id": 10,
+    "name": "Vignesh",
+    "qualification": "BCA",
+    "skills": ["Flutter", "Dart"],
+    "domain": "Mobile App Development",
+    "availability": "Evening",
+    "bio": "Building cross-platform mobile apps."
+  }
+]

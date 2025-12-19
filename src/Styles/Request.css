@@ -1,0 +1,44 @@
+.requestpage {
+  max-width: 800px;
+  padding: 40px;
+}
+
+.requestpage h1 {
+  text-align: center;
+  color: #181819;
+}
+
+.requestcard {
+  display: flex;
+  align-items: center;
+  background-color: #f4f4f4;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.requestcard img {
+  width: 70px;
+  margin-right: 20px;
+}
+
+.requestdetails {
+  flex: 1;
+}
+
+.requestactions button {
+  padding: 8px 12px;
+  margin-left: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.accept {
+  background-color: green;
+  color: white;
+}
+
+.remove {
+  background-color: red;
+  color: white;
+}

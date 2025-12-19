@@ -1,0 +1,64 @@
+
+.sp-container {
+  margin-top: 120px;         
+  padding: 20px;
+  text-align: center;
+}
+
+.sp-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.sp-search {
+  width: 60%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  outline: none;
+}
+
+.sp-search:focus {
+  border-color: #0d47a1;
+}
+
+
+.sp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 10px;
+}
+
+.sp-card {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+  text-align: left;
+  transition: 0.2s ease-in-out;
+}
+
+.sp-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 3px 12px rgba(0,0,0,0.2);
+}
+
+.sp-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #0d47a1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+.sp-btn:hover {
+  background-color: #09357c;
+}

@@ -1,0 +1,14 @@
+
+body, html, #root {
+  background-color: #f7f9fa !important;
+  margin: 0;
+  padding: 0;
+}
+
+
+.App {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f7f9fa;
+  box-sizing: border-box;
+}

@@ -1,0 +1,88 @@
+.home {
+  font-family: Arial, sans-serif;
+}
+.hero {
+  height: 80vh;
+  background-image: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.content {
+  text-align: center;
+  color: #fff;
+  max-width: 700px;
+}
+
+.content h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.buttons .btn {
+  padding: 12px 25px;
+  margin: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn.primary {
+  background-color: #1e90ff;
+  color: white;
+}
+
+.btn.secondary {
+  background-color: #1e90ff;
+  color: white;
+}
+
+.about {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about p {
+  max-width: 700px;
+  margin: auto;
+  
+}
+
+
+.categories h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 220px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  color: black;
+  box-shadow: 0 4px 8px black;
+  
+}
+
+
+.card img {
+  width: 80px;
+  margin-bottom: 15px;
+}

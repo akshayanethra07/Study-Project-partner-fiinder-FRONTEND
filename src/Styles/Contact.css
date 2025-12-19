@@ -1,0 +1,25 @@
+.home-contact {
+  background-color: #f4f4f4;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.home-contact h2 {
+  color: #1e90ff;
+  margin-bottom: 10px;
+}
+
+.home-contact p {
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.contact-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #1e90ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
